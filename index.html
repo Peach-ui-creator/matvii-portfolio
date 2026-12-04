@@ -268,7 +268,10 @@ h2{font-size:clamp(26px,3vw,38px)}
 .lsgal.one figure:first-child{grid-column:auto}
 .lsgal.three figure:first-child img{max-height:520px;object-fit:cover}
 .story{grid-template-columns:repeat(6,minmax(0,1fr))}
-.thumbs{grid-template-columns:repeat(auto-fill,minmax(90px,1fr))}
+.thumbs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(6px,1vw,12px)}
+.thumbs img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:4px;background:#efedeb;transition:transform .4s var(--ease)}
+.thumbs img:hover{transform:scale(1.04)}
+@media (max-width:900px){.thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:1100px){.story{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){
   .trio{grid-template-columns:1fr}
@@ -318,6 +321,12 @@ img.fit{object-fit:contain!important;background:var(--surface)}
   .reels figure{flex:0 0 72vw;scroll-snap-align:start}
   .reels figcaption{font-size:13px}
 }
+
+/* back to top */
+.totop{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:46px;height:46px;border-radius:50%;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 20px/1 var(--sans);cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.12);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease),background .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--surface)}
+html.album-open .totop{display:none}
 </style>
 </head>
 <body>
@@ -686,9 +695,10 @@ img.fit{object-fit:contain!important;background:var(--surface)}
       <figure><img class="fit" src="media/cc-guarantee.webp" alt="Collector's Cage social post Your guarantee with three Speedy bags in brown, yellow and black" loading="lazy" decoding="async"></figure>
       <figure><img class="fit" src="media/cc-auth.webp" alt="Collector's Cage social post Authentication process with three stacked Speedy bags" loading="lazy" decoding="async"></figure>
     </div>
-    <p class="label" style="margin-top:24px">Catalogue consistency</p>
+    <p class="label" style="margin-top:40px">Catalogue consistency</p>
+    <p style="margin:8px 0 16px;color:var(--soft);max-width:40em">The same light, background and framing across the whole range, so every listing looks like part of one shop.</p>
     <div class="thumbs">
-      <img src="media/bag-10.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-11.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-12.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-13.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-14.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-15.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-16.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-17.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-18.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-19.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-20.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-21.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-22.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-23.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-24.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-25.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-26.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300"><img src="media/bag-27.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="300" height="300">
+      <img src="media/bag-10.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-11.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-12.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-14.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-15.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-16.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-17.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-18.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-19.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-20.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-21.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-22.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-23.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-24.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-25.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360"><img src="media/bag-26.webp" alt="Vintage bag, catalogue photo" loading="lazy" decoding="async" width="360" height="360">
     </div>
   </div>
 </section>
@@ -862,6 +872,7 @@ img.fit{object-fit:contain!important;background:var(--surface)}
 
 <footer><span>© <span id="y">2026</span> Milena Matviichuk</span><span>Copenhagen, Denmark</span></footer>
 </div>
+<button class="totop" type="button" aria-label="Back to top">↑</button>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 (function(){
@@ -908,6 +919,10 @@ document.getElementById('y').textContent=new Date().getFullYear();
   var start=(location.hash||'').slice(1);
   if(start.indexOf('album-')===0) open(start);
 })();
+
+(function(){var b=document.querySelector('.totop');if(!b)return;
+function f(){b.classList.toggle('show',(window.scrollY||0)>700)}window.addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',function(){var r=window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:r?'auto':'smooth'})});})();
 </script>
 <script>
 (function(){var vs=document.querySelectorAll('video[data-autoplay]');if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.preload='auto';v.play&&v.play().catch(function(){})});return;}
