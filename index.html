@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Milena Matviichuk · Photographer and Content Creator in Copenhagen</title>
 <link rel="canonical" href="https://matvii.org/">
@@ -33,8 +32,8 @@
   --accent:#4a5d52;
   --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
-  color-scheme:light;
 }
+:root{color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--sans);
@@ -192,7 +191,7 @@ html.album-open{overflow:hidden}
 .lsgal.bts img{aspect-ratio:4/3;object-fit:cover;height:100%}
 @media (max-width:560px){.lsgal,.lsgal.three{grid-template-columns:1fr}}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin-top:8px}
-.thumbs img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}
+.thumbs img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff}
 .album .out{display:inline-block;margin-top:28px;font-weight:500;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
 @media (max-width:900px){.album .grid2{grid-template-columns:1fr}.gal{columns:2}}
 @media (max-width:560px){.gal,.gal.two{columns:1}}
@@ -326,6 +325,20 @@ img.fit{object-fit:contain!important;background:var(--surface)}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 .totop:hover{background:var(--surface)}
 html.album-open .totop{display:none}
+
+/* interiors */
+#interiors .case{max-width:none}
+#interiors .case .ph img{aspect-ratio:16/9;object-position:50% 60%}
+.igal{display:grid;gap:clamp(8px,1.2vw,16px);margin-bottom:clamp(8px,1.2vw,16px)}
+.igal figure{margin:0}
+.igal img{display:block;width:100%;height:auto;background:var(--surface)}
+.igal.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.igal.three img{aspect-ratio:2/3;object-fit:cover}
+.igal.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.igal.two img{aspect-ratio:3/2;object-fit:cover}
+.igal.single{max-width:560px}
+.album h3.ih{font-weight:300;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.01em;color:var(--ink);margin:clamp(24px,4vw,48px) 0 18px;padding-top:18px;border-top:1px solid var(--rule)}
+@media (max-width:560px){.igal.two{grid-template-columns:1fr}.igal.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
 </style>
 </head>
 <body>
@@ -341,7 +354,7 @@ html.album-open .totop{display:none}
   <div>
     <p class="label">Portfolio · Copenhagen</p>
     <h1>Photographer and content creator</h1>
-    <p class="intro">Selected work in <b>product photography</b>, <b>social media</b>, <b>documentary</b> and <b>creative projects</b>. I plan, shoot and edit, with a background in architecture and an eye for light, composition and everyday detail.</p>
+    <p class="intro">Selected work in <b>product and interior photography</b>, <b>social media</b>, <b>documentary</b> and <b>creative projects</b>. I plan, shoot and edit, with a background in architecture and an eye for light, composition and everyday detail.</p>
     <div class="links">
       <a class="ln" href="#work">Selected work</a>
       <a class="ln" href="https://www.instagram.com/milena.matviichuk" target="_blank" rel="noopener">Instagram</a>
@@ -418,7 +431,7 @@ html.album-open .totop{display:none}
 <section id="work" aria-labelledby="work-h">
   <div class="sh">
     <div><p class="label">Selected work</p><h2 id="work-h">Projects</h2></div>
-    <p>Product photography, social media, documentary and creative projects.</p>
+    <p>Product and interior photography, social media, documentary and creative projects.</p>
   </div>
   <div class="work">
     <a class="case wide" href="#album-cc">
@@ -445,6 +458,15 @@ html.album-open .totop{display:none}
       <h3>YogaLifestyle Studio, Kyiv</h3>
       <p>Photo, video and Stories for daily communication and retreats, in the studio's calm tone of voice.</p>
       <p class="role">Content · SoMe · brand consistency</p>
+      <span class="go">Open album <i>→</i></span>
+    </a>
+
+    <a class="case wide" href="#album-interiors">
+      <div class="ph"><img src="media/in-kitchen-wide.webp" alt="White kitchen with an island, black pendant lights and a herringbone oak floor" loading="lazy" decoding="async"></div>
+      <div class="meta"><p class="label">Interiors</p><p class="label">2026</p></div>
+      <h3>Interiors, Copenhagen</h3>
+      <p>A kitchen, a lounge and a window corner in an office, and a street façade. I study the space first: where the light comes from and which lines lead the eye.</p>
+      <p class="role">Interior photo · Fujifilm X-S10 · daylight and interior light</p>
       <span class="go">Open album <i>→</i></span>
     </a>
 
@@ -517,7 +539,7 @@ html.album-open .totop{display:none}
       <span class="go">Open album <i>→</i></span>
     </a>
 
-    <a class="case" href="#album-diy">
+    <a class="case wide" href="#album-diy">
       <div class="ph"><img src="media/diy-box.webp" alt="Illustrated green packaging with glowing cube trees" loading="lazy" decoding="async"></div>
       <div class="meta"><p class="label">Design</p></div>
       <h3>DIY Box “Square World”</h3>
@@ -568,7 +590,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-doc" aria-labelledby="a0-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 4 of 8</span><a href="#album-butterfly">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 5 of 9</span><a href="#album-butterfly">Next →</a></div>
   <div class="in">
     <p class="label">Documentary</p>
     <h2 id="a0-h">Portrait of a Roommate</h2>
@@ -601,7 +623,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-hojskole" aria-labelledby="a1-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 2 of 8</span><a href="#album-yoga">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 2 of 9</span><a href="#album-yoga">Next →</a></div>
   <div class="in">
     <p class="label">Social media · 2024</p>
     <h2 id="a1-h">Roskilde Højskole summer courses</h2>
@@ -631,7 +653,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-yoga" aria-labelledby="a2-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 3 of 8</span><a href="#album-doc">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 3 of 9</span><a href="#album-interiors">Next →</a></div>
   <div class="in">
     <p class="label">Social media · 2021–</p>
     <h2 id="a2-h">YogaLifestyle Studio, Kyiv</h2>
@@ -662,7 +684,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-cc" aria-labelledby="a3-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 1 of 8</span><a href="#album-hojskole">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 1 of 9</span><a href="#album-hojskole">Next →</a></div>
   <div class="in">
     <p class="label">E-commerce · 2025–</p>
     <h2 id="a3-h">Collector's Cage</h2>
@@ -704,7 +726,7 @@ html.album-open .totop{display:none}
 
 
 <section class="album" id="album-butterfly" aria-labelledby="a5-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 5 of 8</span><a href="#album-landscape">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 6 of 9</span><a href="#album-landscape">Next →</a></div>
   <div class="in">
     <p class="label">Portrait series</p>
     <h2 id="a5-h">Butterfly Concept</h2>
@@ -743,7 +765,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-landscape" aria-labelledby="a6-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 6 of 8</span><a href="#album-unite">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 7 of 9</span><a href="#album-unite">Next →</a></div>
   <div class="in">
     <p class="label">Art project</p>
     <h2 id="a6-h">Part of the Landscape</h2>
@@ -769,7 +791,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-unite" aria-labelledby="a4-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 7 of 8</span><a href="#album-diy">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 8 of 9</span><a href="#album-diy">Next →</a></div>
   <div class="in">
     <p class="label">Exhibition · 2023</p>
     <h2 id="a4-h">The Way I Feel Freedom</h2>
@@ -799,7 +821,7 @@ html.album-open .totop{display:none}
 </section>
 
 <section class="album" id="album-diy" aria-labelledby="a8-h">
-  <div class="bar"><a href="#work">← All work</a><span class="label">Album 8 of 8</span><a href="#album-cc">Next →</a></div>
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 9 of 9</span><a href="#album-cc">Next →</a></div>
   <div class="in">
     <p class="label">Design</p>
     <h2 id="a8-h">DIY Box “Square World”</h2>
@@ -865,6 +887,29 @@ html.album-open .totop{display:none}
       <figure><img src="media/studio-orange.webp" alt="Portrait of a man in a checked shirt on an orange backdrop" loading="lazy" decoding="async"></figure>
       <figure><img src="media/studio-blue.webp" alt="Portrait of a woman with hands in her hair on a blue backdrop" loading="lazy" decoding="async"></figure>
     </div>
+  </div>
+</section>
+<section class="album" id="album-interiors" aria-labelledby="ia-h">
+  <div class="bar"><a href="#work">← All work</a><span class="label">Album 4 of 9</span><a href="#album-doc">Next →</a></div>
+  <div class="in">
+    <p class="label">Interior and architectural photography</p>
+    <h2 id="ia-h">Interiors</h2>
+    <div class="grid2">
+      <div><p>A kitchen, a lounge and a window corner in a Copenhagen office, and one street façade. Straight verticals, balanced window light and layered depth.</p></div>
+      <div><dl><dt>Camera</dt><dd>Fujifilm X-S10</dd><dt>Light</dt><dd>Daylight and interior light, on location</dd><dt>Place</dt><dd>Copenhagen, 2026</dd></dl></div>
+    </div>
+    <h3 class="ih">The Kitchen</h3>
+    <div class="igal one"><figure><img src="media/in-kitchen-wide.webp" alt="White kitchen with an island, black pendant lights and an oak floor" loading="lazy" decoding="async"></figure></div>
+    <div class="igal three"><figure><img src="media/in-kitchen-window.webp" alt="White kitchen facing a tall window" loading="lazy" decoding="async"></figure><figure><img src="media/in-cactus.webp" alt="Pendant lights and a cactus on the kitchen island" loading="lazy" decoding="async"></figure><figure><img src="media/in-drawer.webp" alt="Oak cutlery drawer in a white kitchen" loading="lazy" decoding="async"></figure></div>
+    <div class="igal two"><figure><img src="media/in-taps.webp" alt="Two taps in front of a window" loading="lazy" decoding="async"></figure><figure><img src="media/in-kitchen-front.webp" alt="Kitchen window wall with the island in the foreground" loading="lazy" decoding="async"></figure></div>
+    <h3 class="ih">The Lounge</h3>
+    <div class="igal one"><figure><img src="media/in-lounge-front.webp" alt="Black leather sofa and chairs around a stone table" loading="lazy" decoding="async"></figure></div>
+    <div class="igal three"><figure><img src="media/in-lounge-office.webp" alt="Lounge chairs in front of an open office" loading="lazy" decoding="async"></figure><figure><img src="media/in-lounge-corridor.webp" alt="Chairs along a corridor wall" loading="lazy" decoding="async"></figure><figure><img src="media/in-meeting.webp" alt="Glass meeting room seen from the corridor" loading="lazy" decoding="async"></figure></div>
+    <h3 class="ih">The Window Corner</h3>
+    <div class="igal one"><figure><img src="media/in-corner-curtain.webp" alt="Armchair and marble table by a window over the rooftops" loading="lazy" decoding="async"></figure></div>
+    <div class="igal one"><figure><img src="media/in-corner-chairs.webp" alt="Light armchairs and a floor lamp by a large window" loading="lazy" decoding="async"></figure></div>
+    <h3 class="ih">The Street</h3>
+    <div class="igal single"><figure><img src="media/in-street.webp" alt="Yellow townhouse façade with a green door and a passing cyclist" loading="lazy" decoding="async"></figure></div>
   </div>
 </section>
 </main>
