@@ -339,6 +339,24 @@ html.album-open .totop{display:none}
 .igal.single{max-width:560px}
 .album h3.ih{font-weight:300;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.01em;color:var(--ink);margin:clamp(24px,4vw,48px) 0 18px;padding-top:18px;border-top:1px solid var(--rule)}
 @media (max-width:560px){.igal.two{grid-template-columns:1fr}.igal.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
+
+/* job-application tweaks */
+.avail{margin:0 0 24px;font-size:14px;line-height:1.5;color:var(--ink);display:flex;gap:10px;align-items:baseline;max-width:34em}
+.avail::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-1px)}
+.contact .avail{margin:18px 0 0}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(24px,3vw,36px)}
+.skills span{font-size:13px;border:1px solid var(--rule);padding:6px 12px;border-radius:999px;color:var(--ink)}
+.cvbtn{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:12px 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:14px;font-weight:500;transition:opacity .25s var(--ease)}
+.cvbtn:hover{opacity:.85}
+.cgrid a{overflow-wrap:normal}
+footer{padding-right:72px}
+@media (min-width:901px){.cgrid{grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){
+  .top{flex-wrap:wrap;row-gap:8px}
+  .top nav{display:flex;width:100%;overflow-x:auto;gap:22px;font-size:14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .top nav::-webkit-scrollbar{display:none}
+  .top nav a{flex:none;padding:6px 0}
+}
 </style>
 </head>
 <body>
@@ -355,6 +373,7 @@ html.album-open .totop{display:none}
     <p class="label">Portfolio · Copenhagen</p>
     <h1>Photographer and content creator</h1>
     <p class="intro">Selected work in <b>product and interior photography</b>, <b>social media</b>, <b>documentary</b> and <b>creative projects</b>. I plan, shoot and edit, with a background in architecture and an eye for light, composition and everyday detail.</p>
+    <p class="avail">Based in Copenhagen · Open to full-time, part-time, project-based and freelance roles in photography, content creation and visual production</p>
     <div class="links">
       <a class="ln" href="#work">Selected work</a>
       <a class="ln" href="https://www.instagram.com/milena.matviichuk" target="_blank" rel="noopener">Instagram</a>
@@ -413,6 +432,7 @@ html.album-open .totop{display:none}
       </div>
     </div>
   </div>
+  <div class="skills" aria-label="Skills and tools"><span>End-to-end photo + video</span><span>AI image production</span><span>Premiere Pro</span><span>Lightroom</span><span>Photoshop</span><span>CapCut</span><span>Shopify (orders)</span><span>Shipmondo</span><span>Architecture background</span></div>
 </section>
 
 <section id="highlights" aria-labelledby="hl-h">
@@ -571,18 +591,21 @@ html.album-open .totop{display:none}
     </div>
     <div class="cv">
       <h3>Tools</h3>
-      <div class="chips"><span>Canon</span><span>Lumix GH5</span><span>Fujifilm</span><span>Premiere Pro</span><span>CapCut</span><span>Lightroom</span><span>Photoshop</span><span>Canva</span><span>Procreate</span><span>InShot</span></div>
+      <div class="chips"><span>Canon</span><span>Lumix GH5</span><span>Fujifilm</span><span>Premiere Pro</span><span>CapCut</span><span>Lightroom</span><span>Photoshop</span><span>Canva</span><span>Procreate</span><span>InShot</span><span>Shopify</span><span>Shipmondo</span></div>
       <h3>Languages</h3>
       <p style="margin:8px 0 0;color:var(--ink)">Ukrainian, English, Russian, Danish (intermediate)</p>
     </div>
   </div>
+  <a class="cvbtn" href="media/Milena_Matviichuk_CV.pdf" download>Download CV (PDF) ↓</a>
 </section>
 
 <section id="contact" class="contact" aria-labelledby="contact-h">
   <p class="label">Contact</p>
   <h2 id="contact-h">Get in touch</h2>
+  <p class="avail">Based in Copenhagen · Open to full-time, part-time, project-based and freelance roles in photography, content creation and visual production</p>
+  <a class="cvbtn" href="media/Milena_Matviichuk_CV.pdf" download>Download CV (PDF) ↓</a>
   <div class="cgrid">
-    <div><p class="label">Email</p><a href="mailto:milena.matvii.ua@gmail.com">milena.matvii.ua@gmail.com</a></div>
+    <div><p class="label">Email</p><a href="mailto:milena.matvii.ua@gmail.com">milena.matvii.ua@<wbr>gmail.com</a></div>
     <div><p class="label">Phone</p><a href="tel:+4591686188">+45 91 68 61 88</a></div>
     <div><p class="label">Instagram</p><a href="https://www.instagram.com/milena.matviichuk" target="_blank" rel="noopener">@milena.matviichuk</a></div>
     <div><p class="label">Photography</p><a href="https://www.instagram.com/mile_mavii" target="_blank" rel="noopener">@mile_mavii</a></div>
