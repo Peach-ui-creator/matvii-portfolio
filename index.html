@@ -343,11 +343,14 @@ html.album-open .totop{display:none}
 /* job-application tweaks */
 .avail{margin:0 0 24px;font-size:14px;line-height:1.5;color:var(--ink);display:flex;gap:10px;align-items:baseline;max-width:34em}
 .avail::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-1px)}
-.contact .avail{margin:18px 0 0}
+.contact .avail{margin:18px 0 0;max-width:42em}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(24px,3vw,36px)}
 .skills span{font-size:13px;border:1px solid var(--rule);padding:6px 12px;border-radius:999px;color:var(--ink)}
 .cvbtn{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:12px 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:14px;font-weight:500;transition:opacity .25s var(--ease)}
 .cvbtn:hover{opacity:.85}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:22px}
+.ctas .cvbtn{margin-top:0}
+.ctas .ln{font-size:14px;font-weight:500}
 .cgrid a{overflow-wrap:normal}
 footer{padding-right:72px}
 @media (min-width:901px){.cgrid{grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr))}}
@@ -601,8 +604,11 @@ footer{padding-right:72px}
 <section id="contact" class="contact" aria-labelledby="contact-h">
   <p class="label">Contact</p>
   <h2 id="contact-h">Get in touch</h2>
-  <p class="avail">Based in Copenhagen · Open to full-time, part-time, project-based and freelance roles in photography, content creation and visual production</p>
-  <a class="cvbtn" href="media/Milena_Matviichuk_CV.pdf" download>Download CV (PDF) ↓</a>
+  <p class="avail">Based in Copenhagen · Working with brands, studios, and cultural organizations on commercial photography, video, and visual content—as well as select in-house creative roles.</p>
+  <div class="ctas">
+    <a class="cvbtn" href="mailto:milena.matvii.ua@gmail.com?subject=Project%20inquiry%20via%20matvii.org">Start a project inquiry →</a>
+    <a class="ln" href="media/Milena_Matviichuk_CV.pdf" download>Download CV (PDF) ↓</a>
+  </div>
   <div class="cgrid">
     <div><p class="label">Email</p><a href="mailto:milena.matvii.ua@gmail.com">milena.matvii.ua@<wbr>gmail.com</a></div>
     <div><p class="label">Phone</p><a href="tel:+4591686188">+45 91 68 61 88</a></div>
